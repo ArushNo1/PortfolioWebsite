@@ -41,7 +41,7 @@ export const projects: Project[] = [
       'Tracked down agents writing to different SpacetimeDB accounts, which showed "zero entries" despite successful writes',
       'Untangled duplicated frontends and merge conflicts with interactive rebase so Vercel could deploy reliably',
     ],
-    github: 'https://github.com/ArushNo1/sprout',
+    github: 'https://github.com/ArushNo1/sprout-uagent',
     website: 'https://sproutlearn.tech',
     image: '/SproutLearn.png',
     featured: true,
